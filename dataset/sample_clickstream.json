@@ -1,0 +1,3 @@
+{"event_id":"evt-001","user_id":"usr_00001","session_id":"sess_00001","timestamp":"2026-12-10T14:22:05Z","page_url":"/product/phone","product_category":"Electronics","action_type":"VIEW","dwell_time_sec":42.5,"cart_value_usd":149.99,"device_type":"mobile"}
+{"event_id":"evt-002","user_id":"usr_00001","session_id":"sess_00001","timestamp":"2026-12-10T14:22:18Z","page_url":"/cart","product_category":"Electronics","action_type":"ADD_TO_CART","dwell_time_sec":18.0,"cart_value_usd":149.99,"device_type":"mobile"}
+{"event_id":"evt-003","user_id":"usr_00002","session_id":"sess_00002","timestamp":"2026-12-10T14:23:01Z","page_url":"/search","product_category":"Fashion","action_type":"SEARCH","dwell_time_sec":11.2,"cart_value_usd":0.0,"device_type":"desktop"}

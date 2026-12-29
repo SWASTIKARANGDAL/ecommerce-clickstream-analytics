@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.idea/
+.vscode/
+artifacts/
+output/
+checkpoints/
+*.log
+.DS_Store
